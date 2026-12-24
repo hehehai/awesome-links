@@ -359,6 +359,7 @@
 - [Refero](https://refero.design) — product UI and design research library.
 - [httpster.net](https://httpster.net) — gallery of well-designed websites.
 - [Curated.design](https://curated.design) — filterable design inspiration gallery.
+- [Refto Explore](https://refto.one/explore) — curated website gallery by category, style and topic; free to browse without an account.
 - [Hoverstat](https://hoverstat.es) — showcase of unusual interactive web design.
 - [Unsection](https://unsection.com) — curated single-section website examples.
 - [Page Flows](https://pageflows.com) — real product user-flow recordings.
