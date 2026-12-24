@@ -386,6 +386,7 @@
 - [Realtime Colors](https://realtimecolors.com) — visualize and test color palettes on realistic website layouts.
 - [Haikei](https://haikei.app) — generate SVG backgrounds, blobs, waves, and other visual assets.
 - [Chromateque](https://chromateque.netlify.app) — curated color and gradient inspiration tool.
+- [Pik](https://actnow.dev/pik) — macOS menu bar color picker with palettes, 28 code formats and WCAG contrast checks; beta, one-time purchase after a 15-day trial.
 - [Colors Visualizer](https://colors-visualizer.vercel.app) — create and preview color palettes in real time.
 - [Glassmorphism](https://glassmorphism.com) — glassmorphism CSS generator.
 - [Glassmorphism Generator](https://hype4.academy/tools/glassmorphism-generator) — visual glassmorphism generator with adjustable blur, refraction, and depth.
